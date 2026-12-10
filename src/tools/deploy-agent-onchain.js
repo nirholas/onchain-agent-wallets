@@ -41,8 +41,8 @@ export const def = {
 		id: z.string().describe('The agent wallet to publish.'),
 		name: z.string().max(32).optional().describe('On-chain name. Defaults to the agent label or id.'),
 		description: z.string().max(500).optional().describe('What this agent does.'),
-		image: z.string().url().optional().describe('Image URL for the asset.'),
-		model_url: z.string().url().optional().describe('GLB avatar URL, rendered on metaplex.com/agents.'),
+		image: z.url().optional().describe('Image URL for the asset.'),
+		model_url: z.url().optional().describe('GLB avatar URL, rendered on metaplex.com/agents.'),
 		services: z
 			.array(z.object({ name: z.string(), endpoint: z.string() }))
 			.optional()
