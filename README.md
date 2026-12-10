@@ -1,5 +1,10 @@
 # onchain-agent-wallets
 
+<!-- three.ws:badges -->
+[![GitHub stars](https://img.shields.io/github/stars/nirholas/onchain-agent-wallets?style=flat&logo=github)](https://github.com/nirholas/onchain-agent-wallets/stargazers) [![License](https://img.shields.io/github/license/nirholas/onchain-agent-wallets?style=flat)](https://github.com/nirholas/onchain-agent-wallets/blob/HEAD/LICENSE) [![Last commit](https://img.shields.io/github/last-commit/nirholas/onchain-agent-wallets?style=flat)](https://github.com/nirholas/onchain-agent-wallets/commits) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat)](https://github.com/nirholas/onchain-agent-wallets/pulls) [![AI agent friendly](https://img.shields.io/badge/AI%20agents-AGENTS.md%20%2B%20llms.txt-6d5dfc?style=flat)](https://github.com/nirholas/onchain-agent-wallets/blob/HEAD/AGENTS.md)
+<!-- /three.ws:badges -->
+
+
 **Give an AI agent a real Solana wallet without giving it your money.**
 
 `@three-ws/onchain-agent-wallets` is a [Model Context Protocol](https://modelcontextprotocol.io) (MCP) server for Solana that hands any AI agent a spending allowance instead of a private key. The funds stay in an account you own. The agent gets a delegation the SPL Token program caps on-chain, plus guardrails you control, plus the ability to pay x402 APIs out of that allowance. You can revoke it in one instruction, and take the money back without asking the agent.
@@ -279,3 +284,42 @@ Every refusal names the rule that fired (for example `over_daily`) and lists eac
 ## License
 
 Apache-2.0. See [LICENSE](LICENSE).
+
+<!-- three.ws:growth -->
+## Support the project
+
+If onchain-agent-wallets saves you time, **[star it on GitHub](https://github.com/nirholas/onchain-agent-wallets)**. Stars are how other developers and AI agents find the repositories worth trusting, and they cost you one click.
+
+Know someone who would use it? [Post on X](https://twitter.com/intent/tweet?text=onchain-agent-wallets%3A%20Give%20an%20AI%20agent%20a%20real%20Solana%20wallet%20without%20giving%20it%20your%20money&url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fonchain-agent-wallets) · [Share on Bluesky](https://bsky.app/intent/compose?text=onchain-agent-wallets%3A%20Give%20an%20AI%20agent%20a%20real%20Solana%20wallet%20without%20giving%20it%20your%20money%20https%3A%2F%2Fgithub.com%2Fnirholas%2Fonchain-agent-wallets) · [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fonchain-agent-wallets) · [Submit to Hacker News](https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fgithub.com%2Fnirholas%2Fonchain-agent-wallets&t=onchain-agent-wallets%3A%20Give%20an%20AI%20agent%20a%20real%20Solana%20wallet%20without%20giving%20it%20your%20money) · [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fonchain-agent-wallets&title=onchain-agent-wallets%3A%20Give%20an%20AI%20agent%20a%20real%20Solana%20wallet%20without%20giving%20it%20your%20money)
+
+## Built for AI agents too
+
+Coding agents and LLM tooling can read this repo directly: [AGENTS.md](./AGENTS.md), [llms.txt](./llms.txt), [llms-full.txt](./llms-full.txt). Point an agent at `https://github.com/nirholas/onchain-agent-wallets` and it has the context it needs.
+
+## More from the same author
+
+- [All repositories by nirholas](https://github.com/nirholas/nirholas#readme): the full catalog, grouped by topic
+- [three.ws](https://three.ws): the platform for 3D AI agents with Solana wallets, a skill marketplace and x402 payments
+- Questions or ideas: [open an issue](https://github.com/nirholas/onchain-agent-wallets/issues) or [start a discussion](https://github.com/nirholas/onchain-agent-wallets/discussions)
+
+## Contributors
+
+[![Contributors](https://contrib.rocks/image?repo=nirholas/onchain-agent-wallets)](https://github.com/nirholas/onchain-agent-wallets/graphs/contributors)
+
+## Star history
+
+[![Star History Chart](https://api.star-history.com/svg?repos=nirholas/onchain-agent-wallets&type=Date)](https://www.star-history.com/#nirholas/onchain-agent-wallets&Date)
+
+<!-- /three.ws:growth -->
+
+<!-- three.ws:ecosystem -->
+## Part of three.ws
+
+[three.ws](https://three.ws) is a platform for 3D AI agents with Solana wallets: avatars, a skill marketplace, x402 payments and more than seventy MCP servers. `@three-ws/onchain-agent-wallets` is one package from it.
+
+- Documentation site: https://nirholas.github.io/onchain-agent-wallets/
+- npm: https://www.npmjs.com/package/@three-ws/onchain-agent-wallets
+- Canonical source: https://github.com/nirholas/three.ws (this repository is a generated mirror of `packages/onchain-agent-wallets`)
+- Agent-readable summary: [llms.txt](./llms.txt) and [AGENTS.md](./AGENTS.md)
+- Issues and ideas: https://github.com/nirholas/onchain-agent-wallets/issues
+<!-- /three.ws:ecosystem -->
